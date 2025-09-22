@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind CSS</title>
+
+    <!-- Google Font CDN Link start -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Google Font CDN Link end -->
+
+    <!-- Fontawesome Link start -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Fontawesome Font Link end -->
+
+    <!-- SlickSlider CDN Link Start -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"
+    />
+    <!-- SlickSlider CDN Link End -->
+
+    <!-- Css Link Start -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Css Link End -->
+
+    <!-- Tailwind CSS CDN Link Start -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Tailwind CSS CDN Link End -->
+  </head>
+  <body class="font-[Jost]">
+    <!-- Header Part Start -->
+    <section id="header">
+      <div class="container mx-auto flex justify-between items-center py-7.5">
+        <div class="flex">
+          <div class="logo">
+            <img src="./img/logo.png" alt="logo.png" />
+          </div>
+          <div class="menu">
+            <ul class="flex ml-[50px] space-x-6">
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >HOME</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >SHOP</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >COLLECTION</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >JOURNAL</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >LOOKBOOK</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >PAGES</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="icon flex justify-between items-center text-[#222222] text-[20px]"
+        >
+          <a href="#"><i class="fa-solid fa-magnifying-glass ml-[32px]"></i></a>
+          <a href="#"><i class="fa-regular fa-user ml-[32px]"></i></a>
+          <a href="#"><i class="fa-regular fa-heart ml-[32px]"></i></a>
+          <a href="#"><i class="fa-solid fa-bag-shopping ml-[32px]"></i></a>
+          <a href="#"
+            ><i class="fa-solid fa-bars-staggered fa-rotate-180 ml-[32px]"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+    <!-- Header Part End -->
+
+    <!-- Banner Part Start -->
+    <section
+      id="banner"
+      class="bg-[url('./img/bannerBG.png')] bg-no-repeat bg-center"
+    >
+      <ul
+        class="absolute top-1/2 translate-y-[-50%] left-[-10px] flex flex-col items-center z-1"
+      >
+        <li class="py-2">
+          <a href="#" class="text-[#767676] text-[14px] font-normal block"
+            ><i class="fa-brands fa-facebook-f"></i
+          ></a>
+        </li>
+        <li class="py-2">
+          <a href="#" class="text-[#767676] text-[14px] font-normal block"
+            ><i class="fa-brands fa-twitter"></i
+          ></a>
+        </li>
+        <li class="py-2">
+          <a href="#" class="text-[#767676] text-[14px] font-normal block"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+        </li>
+        <li class="py-2">
+          <a href="#" class="text-[#767676] text-[14px] font-normal block"
+            ><i class="fa-brands fa-pinterest"></i
+          ></a>
+        </li>
+        <li class="pt-10">
+          <a
+            href="#"
+            class="text-[#767676] text-[14px] font-normal block rotate-[-90deg]"
+            >FOLLOW US</a
+          >
+        </li>
+      </ul>
+      <div class="absolute bottom-20 right-1">
+        <span
+          class="text-[#767676] text-[14px] font-normal block rotate-[-90deg] relative before:content-[''] before:absolute before:left-[-42px] before:top-[46%] before:h-[2px] before:w-8 before:bg-[#222222]"
+          >SCROLL</span
+        >
+      </div>
+      <div class="container mx-auto">
+        <div class="banner grid lg:grid-cols-2 pt-10 pb-5">
+          <div class="bannerContent mt-60">
+            <h4
+              class="text-[#C32929] text-sm font-medium pl-[55px] relative before:content-[''] before:absolute before:left-0 before:top-1/2 before:-translate-y-[-50%] before:h-[2px] before:w-10 before:bg-[#C32929]"
+            >
+              NEW TREND
+            </h4>
+            <h1
+              class="text-[#222222] text-[70px] leading-[80px] font-normal py-2"
+            >
+              SUMMER SALE STYLISH <span class="font-bold">WOMENS</span>
+            </h1>
+            <a
+              href="#"
+              class="text-[#222222] text-[14px] font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-24 after:bg-[#222222]"
+              >DISCOVER MORE</a
+            >
+          </div>
+          <div class="bannerImg ml-42">
+            <img src="./img/bannerImg.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Banner Part End -->
+
+    <!-- Collection Part Start -->
+    <section id="collection">
+      <div class="container mx-auto my-25">
+        <div class="grid lg:grid-cols-2 gap-6">
+          <div class="collectionLeft relative">
+            <img
+              src="./img/collection1.png"
+              alt="collection1.png"
+              class="w-full h-auto"
+            />
+            <div class="absolute left-10 bottom-10">
+              <p class="text-[#222] text-[14px] font-normal">HOT LIST</p>
+              <h4 class="text-[#000] text-[26px] font-medium py-1">
+                <span class="font-bold">WOMEN</span> COLLECTION
+              </h4>
+              <a
+                class="text-[#212529] text-[14px] font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-13 after:bg-[#212529]"
+                href="#"
+                >SHOP NOW</a
+              >
+            </div>
+          </div>
+          <div class="collectionRight">
+            <div class="relative">
+              <img
+                src="./img/collection2.png"
+                alt="collection2.png"
+                class="w-full h-auto"
+              />
+              <div class="absolute left-10 bottom-10">
+                <p class="text-[#222] text-[14px] font-normal">HOT LIST</p>
+                <h4 class="text-[#000] text-[26px] font-medium py-1">
+                  <span class="font-bold">MEN</span> COLLECTION
+                </h4>
+                <a
+                  class="text-[#212529] text-[14px] font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-13 after:bg-[#212529]"
+                  href="#"
+                  >SHOP NOW</a
+                >
+              </div>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-4 mt-6">
+              <div class="relative">
+                <img
+                  src="./img/collection3.png"
+                  alt="collection3.png"
+                  class="w-full h-auto"
+                />
+                <div class="absolute left-10 bottom-10">
+                  <p class="text-[#222] text-[14px] font-normal">HOT LIST</p>
+                  <h4 class="text-[#000] text-[26px] font-medium py-1">
+                    <span class="font-bold">KIDS</span> COLLECTION
+                  </h4>
+                  <a
+                    class="text-[#212529] text-[14px] font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-13 after:bg-[#212529]"
+                    href="#"
+                    >SHOP NOW</a
+                  >
+                </div>
+              </div>
+              <div class="relative">
+                <img
+                  src="./img/collection4.png"
+                  alt="collection4.png"
+                  class="w-full h-auto"
+                />
+                <div class="absolute left-10 bottom-10">
+                  <h4 class="text-[#000] text-[26px] font-medium">
+                    <span class="font-bold">E-GIFT</span> CARDS
+                  </h4>
+                  <p class="text-[#222] text-[14px] font-normal w-54 pt-1 pb-3">
+                    Surprise someone with the gift they really want.
+                  </p>
+                  <a
+                    class="text-[#212529] text-[14px] font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-13 after:bg-[#212529]"
+                    href="#"
+                    >DISCOVER MORE</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Collection Part End -->
+
+    <!-- products part Start -->
+    <section id="products">
+      <div class="container mx-auto my-25">
+        <div class="productsHead grid lg:grid-cols-1 text-center">
+          <h3 class="text-[#222222] text-[35px] font-normal">
+            OUR TRENDY <span class="text-[#212529] font-bold">PRODUCTS</span>
+          </h3>
+          <ul class="productsHeadBtn flex justify-center pt-6 pb-[45px] gap-6">
+            <li>
+              <a
+                href="#"
+                class="text-[#B5B5B5] font-medium transition-all duration-400 relative hover:text-[#222222] after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                >ALL</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="text-[#B5B5B5] font-medium transition-all duration-400 relative hover:text-[#222222] after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                >NEWARRIVALS</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="text-[#B5B5B5] font-medium transition-all duration-400 relative hover:text-[#222222] after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                >BEST SELLER</a
+              >
+            </li>
+            <li>
+              <a
+                href="#"
+                class="text-[#B5B5B5] font-medium transition-all duration-400 relative hover:text-[#222222] after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                >TOP RATING</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="productItems grid lg:grid-cols-4 gap-6">
+          <div class="group">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto"
+                src="img/product1.png"
+                alt="product1.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Cropped Faux Leather Jacket
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $29
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto"
+                src="img/product2.png"
+                alt="product1.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Calvin Shorts
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $62
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto"
+                src="img/product3.png"
+                alt="product1.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Kirby T-Shirt
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $17
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto"
+                src="img/product4.png"
+                alt="product1.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Cableknit Shawl
+              </p>
+              <p class="text-[16px] leading-[23px] font-normal">
+                <span class="text-[#767676] line-through mr-2">$129</span>
+                <span class="text-red-600 font-semibold">$99</span>
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="productItems grid lg:grid-cols-4 gap-6 pt-12">
+          <div class="group">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto"
+                src="img/product5.png"
+                alt="product1.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Colorful Jacket
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $29
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto"
+                src="img/product6.png"
+                alt="product1.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Shirt In Botanical Cheetah Print
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $62
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto"
+                src="img/product7.png"
+                alt="product1.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Cotton Jersey T-Shirt
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $17
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto"
+                src="img/product8.png"
+                alt="product1.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Zessi Dresses
+              </p>
+              <p class="text-[16px] leading-[23px] font-normal">
+                <span class="text-[#767676] line-through mr-2">$129</span>
+                <span class="text-red-600 font-semibold">$99</span>
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="text-center pt-11">
+          <a
+            href="#"
+            class="text-[#222222] text-[14px] font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-24 after:bg-[#222222]"
+          >
+            SEE ALL PRODUCT
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- products part end -->
+
+    <!-- Banner2 Part Start -->
+    <section
+      id="banner2"
+      class="bg-[url('./img/bannerBG2.jpg')] bg-no-repeat bg-center mb-25"
+    >
+      <div class="container mx-auto">
+        <div class="banner grid lg:grid-cols-2 pb-5">
+          <div class="bannerContent pt-52 pb-9">
+            <h4
+              class="text-[#C32929] text-sm font-medium pl-[55px] relative before:content-[''] before:absolute before:left-0 before:top-1/2 before:-translate-y-[-50%] before:h-[2px] before:w-10 before:bg-[#C32929]"
+            >
+              DEAL OF THE WEEK
+            </h4>
+            <h1
+              class="text-[#222222] uppercase text-[70px] leading-[80px] font-normal py-2"
+            >
+              <span class="font-bold">Spring</span> Collection
+            </h1>
+            <a
+              href="#"
+              class="text-[#222222] text-[14px] font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-24 after:bg-[#222222]"
+              >SHOP NOW
+            </a>
+
+            <!-- Countdown -->
+            <div class="flex gap-6 pt-30">
+              <!-- Days -->
+              <div class="">
+                <p id="days" class="text-3xl tracking-wide text-[#222222]">
+                  05
+                </p>
+                <p
+                  class="uppercase font-bold text-[16px] tracking-widest text-[#767676]"
+                >
+                  Days
+                </p>
+              </div>
+
+              <span class="text-3xl mt-[-4px]">:</span>
+
+              <!-- Hours -->
+              <div class="">
+                <p id="hours" class="text-3xl tracking-wide text-[#222222]">
+                  07
+                </p>
+                <p
+                  class="uppercase font-bold text-[16px] tracking-widest text-[#767676]"
+                >
+                  Hours
+                </p>
+              </div>
+
+              <span class="text-3xl mt-[-4px]">:</span>
+
+              <!-- Minutes -->
+              <div class="">
+                <p id="minutes" class="text-3xl tracking-wide text-[#222222]">
+                  09
+                </p>
+                <p
+                  class="uppercase font-bold text-[16px] tracking-widest text-[#767676]"
+                >
+                  Min
+                </p>
+              </div>
+
+              <span class="text-3xl mt-[-4px]">:</span>
+
+              <!-- Seconds -->
+              <div class="">
+                <p id="seconds" class="text-3xl tracking-wide text-[#222222]">
+                  03
+                </p>
+                <p
+                  class="uppercase font-bold text-[16px] tracking-widest text-[#767676]"
+                >
+                  Sec
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Banner2 Part End -->
+
+    <!-- Banner3 Part Start -->
+    <section id="banner3">
+      <div class="container mx-auto my-25">
+        <div class="grid lg:grid-cols-2 gap-6">
+          <div class="collectionLeft relative">
+            <img
+              src="./img/image 19.png"
+              alt="collection1.png"
+              class="w-full h-auto"
+            />
+            <div class="absolute left-10 bottom-10">
+              <p class="text-[#fff] text-[18px] font-medium">STARTING AT $19</p>
+              <h4 class="text-[#fff] text-[26px] font-medium py-1">
+                Women’s T-Shirts
+              </h4>
+              <a
+                class="text-[#fff] text-[14px] font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-13 after:bg-[#fff]"
+                href="#"
+                >SHOP NOW</a
+              >
+            </div>
+          </div>
+          <div class="collectionRight relative">
+            <img
+              src="./img/image 18.png"
+              alt="collection2.png"
+              class="w-full h-auto"
+            />
+            <div class="absolute left-10 bottom-10">
+              <p class="text-[#222222] text-[18px] font-medium">
+                STARTİNG AT $39
+              </p>
+              <h4 class="text-[#000] text-[26px] font-medium py-1">
+                Men’s Sportswear
+              </h4>
+              <a
+                class="text-[#222222] text-[14px] font-medium relative after:content-[''] after:absolute after:left-0 after:bottom-[-5px] after:h-[2px] after:w-13 after:bg-[#222222]"
+                href="#"
+                >SHOP NOW</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Banner3 Part End -->
+
+    <!-- Slider Part Start -->
+    <section id="slider">
+      <div class="container mx-auto my-25">
+        <div class="sliderHead text-center pb-8">
+          <h3
+            class="text-[#222222] uppercase text-[35px] leading-[50px] font-normal"
+          >
+            LIMITED <span class="font-bold">EDITION</span>
+          </h3>
+        </div>
+        <div class="slider">
+          <div class="group mr-4 ml-4">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto object-cover"
+                src="img/slider1.png"
+                alt="slider1.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Hub Accent Mirror
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $29
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group mr-4 ml-4">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto object-cover"
+                src="img/slider2.png"
+                alt="slider2.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Hosking Blue Area Rug
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $62
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group mr-4 ml-4">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto object-cover"
+                src="img/slider3.png"
+                alt="slider3.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Hanneman Pouf
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $17
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group mr-4 ml-4">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto object-cover"
+                src="img/slider4.png"
+                alt="slider4.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Cushion Futon Slipcover
+              </p>
+              <p class="text-[16px] leading-[23px] font-normal">
+                <span class="text-[#767676] line-through mr-2">$129</span>
+                <span class="text-red-600 font-semibold">$99</span>
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group mr-4 ml-4">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto object-cover"
+                src="img/slider3.png"
+                alt="slider3.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Cropped Faux Leather Jacket
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $29
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group mr-4 ml-4">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto object-cover"
+                src="img/slider1.png"
+                alt="slider1.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Cropped Faux Leather Jacket
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $29
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group mr-4 ml-4">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto object-cover"
+                src="img/slider4.png"
+                alt="slider4.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Cushion Futon Slipcover
+              </p>
+              <p class="text-[16px] leading-[23px] font-normal">
+                <span class="text-[#767676] line-through mr-2">$129</span>
+                <span class="text-red-600 font-semibold">$99</span>
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+          <div class="group mr-4 ml-4">
+            <div class="productItemImg relative overflow-hidden">
+              <img
+                class="w-full h-auto object-cover"
+                src="img/slider2.png"
+                alt="slider2.png"
+              />
+              <a
+                href="#"
+                class="opacity-0 group-hover:opacity-100 transition duration-400 text-white uppercase text-[16px] bg-black w-full text-center py-4 absolute left-1/2 -translate-x-1/2 bottom-0"
+              >
+                Add To Card
+              </a>
+            </div>
+            <div class="productItemContent relative pt-4 pb-2">
+              <span
+                class="text-[#767676] text-[14px] leading-[24px] font-normal"
+                >Dresses</span
+              >
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                Hosking Blue Area Rug
+              </p>
+              <p class="text-[#222222] text-[16px] leading-[23px] font-normal">
+                $62
+              </p>
+              <a
+                href="#"
+                class="text-[#767676] text-[16px] absolute bottom-[50px] right-2 flex items-center justify-center w-[30px] h-[30px] rounded-full hover:bg-[#D6001C] hover:text-white transition-colors duration-400"
+              >
+                <i class="fa-regular fa-heart"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Slider Part End -->
+
+    <!-- Slider Part Start -->
+    <section id="uomo">
+      <div class="container mx-auto my-25">
+        <div class="uomoHead text-center pb-8">
+          <h3
+            class="text-[#222222] uppercase text-[35px] leading-[50px] font-normal"
+          >
+            @UOMO
+          </h3>
+        </div>
+        <img src="img/item.png" alt="item.png" class="w-full h-auto" />
+        <div class="flex justify-between mt-30 ml-30 mr-30">
+          <div class="text-center">
+            <img src="img/Vector1.png" alt="Vector1.png" class="mx-auto" />
+            <p class="text-[#000] text-[18px] font-medium pt-[25px] pb-[4px]">
+              FAST AND FREE DELIVERY
+            </p>
+            <span class="text-[#767676] text-[15px] font-normal"
+              >Free delivery for all orders over $140</span
+            >
+          </div>
+          <div class="text-center">
+            <img src="img/Vector2.png" alt="Vector2.png" class="mx-auto" />
+            <p class="text-[#000] text-[18px] font-medium pt-[25px] pb-[4px]">
+              24/7 CUSTOMER SUPPORT
+            </p>
+            <span class="text-[#767676] text-[15px] font-normal"
+              >Friendly 24/7 customer support</span
+            >
+          </div>
+          <div class="text-center">
+            <img src="img/surface1.png" alt="surface1.png" class="mx-auto" />
+            <p class="text-[#000] text-[18px] font-medium pt-[25px] pb-[4px]">
+              MONEY BACK GUARANTEE
+            </p>
+            <span class="text-[#767676] text-[15px] font-normal"
+              >We return money within 30 days</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Slider Part End -->
+
+    <!-- Footer Part Start -->
+    <section id="footer" class="bg-[#E4E4E4]">
+      <div class="container mx-auto pt-25">
+        <div class="flex justify-between">
+          <div class="w-[282px]">
+            <img src="img/logo.png" alt="logo.png" />
+            <p class="text-[#222] text-[14px] font-normal leading-6 pt-11 pb-6">
+              1418 River Drive, Suite 35 Cottonhall, CA 9622 United States
+            </p>
+            <p class="text-[#222] text-[14px] font-medium">sale@uomo.com</p>
+            <p class="text-[#222] text-[14px] font-medium">+1 246-345-0695</p>
+            <div class="social flex justify-between w-52 pt-12">
+              <a
+                href="#"
+                class="text-[15px] text-[#222] hover:text-[#767676] transition-all duration-400"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a
+                href="#"
+                class="text-[15px] text-[#222] hover:text-[#767676] transition-all duration-400"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+              <a
+                href="#"
+                class="text-[15px] text-[#222] hover:text-[#767676] transition-all duration-400"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                href="#"
+                class="text-[15px] text-[#222] hover:text-[#767676] transition-all duration-400"
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+              <a
+                href="#"
+                class="text-[15px] text-[#222] hover:text-[#767676] transition-all duration-400"
+                ><i class="fa-brands fa-pinterest"></i
+              ></a>
+            </div>
+          </div>
+          <div class="">
+            <h3 class="text-[#222222] text-[18px] font-medium pb-[25px]">
+              COMPANY
+            </h3>
+            <ul>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Affiliates</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Blog</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="">
+            <h3 class="text-[#222222] text-[18px] font-medium pb-[25px]">
+              SHOP
+            </h3>
+            <ul>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >New Arrivals</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Accessories</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Men</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Women</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Shop All</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="">
+            <h3 class="text-[#222222] text-[18px] font-medium pb-[25px]">
+              HELP
+            </h3>
+            <ul>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Customer Service</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >My Account</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Find a Store</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Legal & Privacy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Contact</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-[#222222] text-sm font-medium leading-10 relative after:absolute after:content-[''] after:left-0 after:bottom-[-5px] after:h-[2px] after:w-0 after:bg-[#222222] after:transition-all after:duration-400 hover:after:w-[70%]"
+                  >Gift Card</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="">
+            <h3 class="text-[#222222] text-[18px] font-medium pb-[25px]">
+              SUBSCRIBE
+            </h3>
+            <p
+              class="text-[#222] text-[14px] font-normal leading-6 pb-4 w-[275px]"
+            >
+              Be the first to get the latest news about trends, promotions, and
+              much more!
+            </p>
+
+            <form action="" class="relative">
+              <input
+                type="email"
+                placeholder="Your email address"
+                class="bg-white outline-none py-4 px-6 w-[330px] placeholder:text-[#222] placeholder:text-[14px]"
+              />
+              <a
+                href="#"
+                class="uppercase absolute right-5 top-1/2 -translate-y-1/2"
+                >join</a
+              >
+            </form>
+            <div class="payment">
+              <h3 class="text-[#222] text-[15px] font-medium pb-3 pt-10">
+                Secure payments
+              </h3>
+              <img src="img/payment.png" alt="payment.png" />
+            </div>
+          </div>
+        </div>
+        <div class="bg-[#CFCDCD] w-full h-[2px] mt-[88px]"></div>
+
+
+        <div class="flex justify-between items-center py-8 relative">
+          <!-- Left Side -->
+          <div>
+            <p class="text-[#222] text-[14px] font-normal">©2020 Uomo</p>
+          </div>
+
+          <!-- Right Side -->
+          <div class="ml-auto flex items-center space-x-6">
+            <!-- Language Dropup -->
+            <div class="relative flex mr-5">
+              <span class="text-[#767676] text-[14px] font-normal pr-3"
+                >Language</span
+              >
+              <button
+                id="langBtn"
+                class="text-[14px] font-normal text-[#222] flex items-center"
+              >
+                United Kingdom | English
+                <i class="fa-solid fa-chevron-up ml-1"></i>
+              </button>
+
+              <!-- Dropup Menu -->
+              <div
+                id="langMenu"
+                class="absolute bottom-full right-0 mb-1 w-30 bg-white border border-gray-200 rounded-lg shadow-lg hidden"
+              >
+                <ul class="py-2 text-sm text-gray-700">
+                  <li>
+                    <a href="#" class="block px-4 py-2 hover:bg-gray-100 text-end"
+                      >English</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="block px-4 py-2 hover:bg-gray-100 text-end"
+                      >Bangla</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="block px-4 py-2 hover:bg-gray-100 text-end"
+                      >Arabic</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Currency Dropup -->
+            <div class="relative flex">
+              <span class="text-[#767676] text-[14px] font-normal pr-3"
+                >Currency</span
+              >
+              <button
+                id="currencyBtn"
+                class="text-[14px] font-normal text-[#222] flex items-center"
+              >
+                $ USD <i class="fa-solid fa-chevron-up ml-1"></i>
+              </button>
+
+              <!-- Dropup Menu -->
+              <div
+                id="currencyMenu"
+                class="absolute bottom-full right-0 mb-1 w-30 bg-white border border-gray-200 rounded-lg shadow-lg hidden"
+              >
+                <ul class="py-2 text-sm text-gray-700">
+                  <li>
+                    <a href="#" class="block px-4 py-2 hover:bg-gray-100 text-end"
+                      >$ USD</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="block px-4 py-2 hover:bg-gray-100 text-end"
+                      >€ Euro</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="block px-4 py-2 hover:bg-gray-100 text-end"
+                      >৳ Taka</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer Part End -->
+
+    <!-- Script Link Start -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="js/script.js"></script>
+    <!-- Script Link End -->
+  </body>
+</html>
